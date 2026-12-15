@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" width="400" height="460">
-  <rect width="400" height="460" fill="#e7eefa"/>
-  <circle cx="200" cy="190" r="78" fill="#0b1d38"/>
-  <text x="200" y="213" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#fff">NS</text>
-  <path d="M55 460c8-100 68-150 145-150s137 50 145 150z" fill="#1d5fd0"/>
-</svg>
